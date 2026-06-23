@@ -1,9 +1,9 @@
-import Chat from "./pages/Chat";
+import Dashboard from "./Dashboard";
 
 function App() {
 
     return (
-        <Chat />
+        <Dashboard />
     );
 }
 
